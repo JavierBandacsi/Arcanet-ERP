@@ -1,0 +1,134 @@
+.responsive-grid {
+    display: grid;
+    gap: 1rem;
+    width: 100%;
+    /*max-width: 1200px;  Aumentado para acomodar mejor dos columnas */
+    margin: 0 auto;
+    /* Por defecto en móvil muestra 1 columna */
+    grid-template-columns: 1fr;
+}
+
+/* El resto de los estilos se mantienen igual */
+.card-item {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 1rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    text-align: justify;
+    margin-top:10px;
+}
+
+.card-header {
+    background: #f8f9fa;
+    padding: 0.75rem;
+    margin: -1rem -1rem 1rem -1rem;
+    border-bottom: 1px solid #ddd;
+    border-radius: 4px 4px 0 0;
+    font-size: 1.1em;
+}
+
+.card-row {
+    /*display: flex;*/
+    align-items: flex-start;
+}
+
+.card-label {
+    font-weight: bold;
+    width: 120px;
+    flex-shrink: 0;
+    color: #000000;
+}
+
+.card-value {
+    flex-grow: 1;
+}
+
+.card-actions {
+    text-align: right;
+    padding-top: 0.75rem;
+    border-top: 1px solid #eee;
+    margin-top: 0.5rem;
+}
+
+/* Base button styles */
+.btn-base {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    color: white;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background-color 0.2s;
+    background: #007bff;
+    /* font-weight: bold; */
+    /* border: 1px solid #007bff; */
+}
+
+.btn-base:hover {
+    text-decoration: none;
+    background: #0056b3;
+}
+
+/* Specific buttons*/
+.btn-evidence {
+    background: #007bff;
+}
+
+.btn-evidence:hover {
+    background: #0056b3;
+}
+
+.btn-progress {
+    background: #007bff;
+}
+
+.btn-progress:hover {
+    background: #0056b3;
+}
+
+/* Specific buttons listaDeTareasPorProyCot */
+.btn-verTareas {
+    background: #007bff;
+}
+
+.btn-verTareas:hover {
+    background: #0056b3;
+}
+
+.btn-verPersonal {
+    background: #28a745;
+}
+
+.btn-verPersonal:hover {
+    background: #1d7832;
+}
+
+.btn-verMateriales {
+    background: #ff6600;
+}
+
+.btn-verMateriales:hover {
+    background: #bb4b00;
+}
+
+.no-records {
+    text-align: center;
+    padding: 2rem;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    color: #dc3545;
+    /* Aseguramos que el mensaje de no registros ocupe todo el ancho */
+    grid-column: 1 / -1;
+}
+.progress-bar {
+    font-size: 16px;
+    font-weight: bold;
+}
+.progress{
+    border-radius: 6px;
+    margin-top: 5px;
+    margin-bottom: 0px;
+}
